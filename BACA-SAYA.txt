@@ -1,0 +1,21 @@
+PAKET WEBSITE PT GARAM SUMENEP INDONESIA
+
+Isi paket
+- index.html   : halaman website (satu file)
+- img/         : semua foto dan logo
+- favicon.ico  : ikon kecil di tab browser
+
+Cara unggah (cPanel / hosting biasa)
+1. Masuk ke cPanel, buka File Manager, lalu buka folder public_html.
+2. Unggah file ZIP ini, klik kanan, pilih Extract.
+3. Pastikan index.html berada langsung di dalam public_html, bersama folder img (bukan di dalam folder lain).
+4. Buka alamat domain Anda di browser.
+
+Cara unggah (Netlify / Cloudflare Pages)
+- Ekstrak ZIP, lalu seret seluruh isi folder ke halaman Deploy.
+
+Agar muncul di Google
+- Daftarkan domain di Google Search Console, lalu kirim alamat websitenya.
+- Buat Google Business Profile agar perusahaan muncul di Google Maps.
+
+Kontak di website saat ini hanya email: garsumindonesia@gmail.com
